@@ -5,7 +5,7 @@
 - Date: 2026-10-06
 - Accountable roles: Product + Security + EA + solution data owners; named acceptance pending.
 - EA v2: changes required against a60a88d; no approval recorded.
-- PP-EA-01 reconciliation: current-priority authority clarified in author revision 3; exact-commit EA re-review still required.
+- PP-EA-01 reconciliation: **resolved in documentation** by [exact-commit EA narrow re-review](https://github.com/luzviana/Partner-Portal/pull/1#pullrequestreview-6400028545) at `a524bdb6edda5234d4d0c54c691b6083c24dd726`; no repeat correction requested.
 - User implementation approval: pending, no approval recorded.
 
 ## Context
